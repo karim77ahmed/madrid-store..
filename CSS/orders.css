@@ -1,0 +1,81 @@
+ @import url('https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Gulzar&family=Handjet:wght@100..900&family=Playwrite+IE+Guides&display=swap');
+
+ * {
+     margin: 0;
+     padding: 0;
+     font-family: Beiruti, sans-serif;
+     box-sizing: border-box;
+ }
+
+ h1,h2 {
+     color: #000;
+     font-size: 50px;
+     margin-top: 50px;
+     text-align: center;
+ }
+
+ table {
+     border-collapse: collapse;
+     width: 80%;
+     margin: 10px 0;
+     text-align: center;
+     padding: 5px;
+     font-size: 20px;
+     color: #000;
+     margin: auto;
+ }
+
+
+
+ th {
+     background-color: #c7c6c6;
+ }
+
+ td,th {
+     padding: 8px;
+ }
+
+ tr:hover {
+     background-color: #eee;
+ }
+
+ form {
+     display: inline-block;
+ }
+
+ button {
+     background-color: #4CAF50;
+     border: none;
+     padding: 15px 32px;
+     text-align: center;
+     font-size: 20px;
+     margin: 4px 7px;
+     cursor: pointer;
+     border-radius: 12px;
+     color: white;
+     transition: all 0.3s ease-in-out;
+ }
+
+ button:hover {
+     background-color: #45a049;
+ }
+
+ button a {
+     text-decoration: none;
+     color: white;
+ }
+
+ form button {
+     background-color: red;
+ }
+
+ form button:hover {
+     background-color: #cb1111;
+ }
+
+ .button {
+     margin: auto;
+     display: flex;
+     justify-content: center;
+     margin-top: 50px;
+ }

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin</title>
+  <script>
+    if(localStorage.getItem('mode') === 'white') {
+      document.documentElement.classList.add('white');
+    }
+  </script>  
+  <link rel="icon" href="assets/RealMadridLOGpesuni.png">
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="CSS/all.min.css">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+  <!--Header-->
+  <div class="log">
+    <img src="assets/RealMadridLOGpesuni.png" alt="logo">
+    <h1> Madrid Store Admin </h1>
+    <nav>
+        <a href="index.html"><i class="fa-regular fa-house"></i> HOME</a>
+        <a class="dark-mode" id="mode"><i class="fa-solid fa-sun"></i> </a>
+    </nav>
+    
+  </div>
+  <!-- end Header -->
+
+  <!--Admin-->
+  <section class=" container admin" dir="rtl">
+    <div class="row g-4 d-flex justify-content-center align-items-center flex-wrap" style="gap: 15px;">
+
+      <div class="card text-center mb-3" style="max-width: 18rem;">
+        <div class="card-body">
+          <h5 class="card-icon">🧾</h5>
+          <p class="card-title ">اداره الطلبات</p>
+          <a href="#" class="btn btn-primary">Go Orders </a>
+        </div>
+      </div>
+
+      <div class="card text-center mb-3" style="width: 18rem;">
+        <div class="card-body">
+          <h5 class="card-icon">📱</h5>
+          <p class="card-title ">اداره المنتجات</p>
+          <a href="#" class="btn btn-primary">Go Products </a>
+        </div>
+      </div>
+
+      <div class="card text-center mb-3" style="max-width: 18rem;">
+        <div class="card-body">
+          <h5 class="card-icon">👤</h5>
+          <p class="card-title ">اداره المستخدمين</p>
+          <a href="#" class="btn btn-primary">Go Users </a>
+        </div>
+      </div>
+
+      <div class="card text-center mb-3" style="max-width: 18rem;">
+        <div class="card-body">
+          <h5 class="card-icon">💰</h5>
+          <p class="card-title ">اداره الدفع</p>
+          <a href="#" class="btn btn-primary">Go Payment </a>
+        </div>
+      </div>
+
+      <div class="card text-center mb-3" style="max-width: 18rem;">
+        <div class="card-body">
+          <h5 class="card-icon">📊</h5>
+          <p class="card-title ">اداره التقارير</p>
+          <a href="#" class="btn btn-primary">Go Report </a>
+        </div>
+      </div>
+
+      <div class="card text-center mb-3" style="max-width: 18rem;">
+        <div class="card-body">
+          <h5 class="card-icon">🔒</h5>
+          <p class="card-title ">اداره الحسابات</p>
+          <a href="#" class="btn btn-primary">Go Account </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- End Admin -->
+  <script src="JS/all.min.js"></script>
+  <script src="JS/bootstrap.min.js"></script>
+  <script src="JS/script.js"></script>
+</body>
+
+</html>

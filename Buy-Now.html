@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buy Now </title>
+  <script>
+    if(localStorage.getItem('mode') === 'white') {
+      document.documentElement.classList.add('white');
+    }
+  </script>  
+  <link rel="icon" href="assets/RealMadridLOGpesuni.png">
+  <link rel="stylesheet" href="CSS/style.css" />
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!--Chat-->
+  <button class="chat"><a href="https://m.me/3.karim.77" target="_blank"><i class="fa-solid fa-headset fa-2xl"
+        style="color: rgb(0, 0, 0);"></i> </a></button>
+  <!--Header-->
+  <header class="header">
+    <div class="logo">
+      <img src="assets/RealMadridLOGpesuni.png" alt="icon">
+      <h1>MADRID STORE</h1>
+    </div>
+    <nav>
+      <a href="index.html"><i class="fa-regular fa-house" ></i> HOME</a>
+      <a href="Buy-Now.html"><i class="fa-solid fa-cart-plus" ></i> BUY NOW</a>
+      <a href="About.html"> <i class="fa-regular fa-circle-user" ></i>ABOUT US </a>
+      <a class="dark-mode" id="mode"><i class="fa-solid fa-sun"></i> </a>
+    </nav>
+  </header>
+  <!-- end Header -->
+
+  <!--Buy Now-->
+  <div class="form-container">
+    <form class="buyForm" id="buyForm" >
+      <h2> BUY NOW</h2>
+
+      <label>name:</label>
+      <input type="text" name="name" id="name" required>
+
+      <label>phone number:</label>
+      <input type="tel" name="phone" id="phone" required>
+
+      <label>phone type :</label>
+      <input list="phones" name="type" id="type">
+      <datalist id="phones">
+        <option value="iPhone 15 Pro Max"></option> 
+        <option value="One plus 12"></option> 
+        <option value="Oppo Reno 10"></option>  
+        <option value="Realme 11 Pro"></option> 
+        <option value="Huawei p60 "></option> 
+        <option value="Samsung Galaxy S24 Ultra"></option>  
+        <option value="Readmi 15C"></option>  
+        <option value="Iphone 17 pro max"></option> 
+        <option value="Realme 12 Pro"></option> 
+        <option value="Oppo Reno 12"></option>  
+        <option value="Readmi 14C"></option>  
+        <option value="Vivo Y35"></option>  
+        <option value="Iphone 16 Pro"></option> 
+        <option value="Readmi Note 15 Pro"></option>  
+        <option value="Tecno Spark 30 Pro"></option>  
+        <option value="Vivo V40 Lite"></option> 
+      </datalist> 
+
+      <label>address:</label>
+      <input type="text" name="address" id="address">
+
+      <button type="submit" onclick="confirm()"">Confirm Order </button>
+    </form>
+  </div>
+  <!-- End Buy Now -->
+
+  <!--Footer-->
+  <footer>
+    <p> Copyright &copy; 2025 Madrid Store | All Rights Reserved </p>
+    <div id="time"></div>
+    <a href="#" target="_blank"> <i class="fa-brands fa-whatsapp fa-lg"></i></a>
+    <a href="#" target="_blank"> <i class="fa-brands fa-instagram fa-lg"></i> </a>
+    <a href="#" target="_blank"> <i class="fa-brands fa-facebook fa-lg"></i> </a>
+    <a href="#" target="_blank"> <i class="fa-brands fa-tiktok fa-lg"></i> </a>
+  </footer>
+  <!-- End Footer -->
+
+  <script src="JS/all.min.js"></script>
+  <script src="JS/script.js"></script>
+</body>
+
+</html>
